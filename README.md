@@ -59,7 +59,6 @@ Patitas Motor Semana 2/
 │   ├── Cola.js, Pila.js, RegistroClinico.js, Recepcion.js, Editor.js, catalogo.js
 │   ├── reporte.js
 │   └── simulacion.js
-├── Pruebas/                 # nombres originales del GitHub
 │   ├── nodo.js
 │   ├── ListaEnlazada.js
 │   └── correcciones.js
@@ -68,7 +67,6 @@ Patitas Motor Semana 2/
 │   ├── cola.js, medir-cola.js, recepcion.js, editor.js
 │   ├── catalogo.js, recursion.js, todo.js
 ├── bitacora.md
-├── bitacora.md             # acceso al texto de la bitácora
 ├── GUIA_PASO_A_PASO.md
 ├── demo.js
 └── README.md
@@ -121,4 +119,8 @@ Este repositorio independiente contiene **12 commits** de estudio, uno por cada 
 
 ## Repositorio de GitHub
 
-Este repositorio de estudio está publicado en https://github.com/Ramael-L/patitas-motor-semana-2-i.a. Contiene 12 commits de MiniRetos más un commit inicial de preparación.
+
+
+## Empieza por la guía
+
+Abre [la guía de estudio de los 12 MiniRetos](GUIA_PASO_A_PASO.md). Luego usa [el mapa de enunciados y rutas](MAPA_DE_ENUNCIADOS_Y_RUTAS.md) para ubicar el archivo y la prueba de cada punto. Esta copia se preparó a partir de [la implementación de referencia con IA](https://github.com/Ramael-L/Motor_Patitas_I.A), con rutas normalizadas y distintos commits por MiniReto. No se presenta como trabajo independiente sin asistencia. No incluye revisiones de pares ni sustentaciones simuladas como si hubieran ocurrido.
