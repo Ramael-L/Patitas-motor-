@@ -456,7 +456,4 @@ node pruebas/todo.js
 
 Antes de cualquier `git add`, compruebo `git rev-parse --show-toplevel` y `git remote -v` para asegurarme de estar dentro del repositorio correcto. Debo hacer un commit por MiniReto al trabajar las etapas una a una, y el lanzamiento final se identifica como **Patitas v1.0**.
 
-
-## Nota sobre esta copia independiente
-
-Esta implementación asistida por IA vive en `Patitas Motor Semana 2`. **No representa el trabajo propio del estudiante ni modifica el repositorio original `Patitas-Motor`**. El historial local se creó como una secuencia de 12 commits explicativos para estudiar los MiniRetos.
+La procedencia y el alcance de estos registros están en el [README](README.md#guías-y-procedencia).

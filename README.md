@@ -1,13 +1,10 @@
-# Patitas Motor Semana 2 — Motor Patitas v1.0 (Semana 2)
+# Patitas Motor · Semana 2
 
 Proyecto de práctica de JavaScript para administrar historiales clínicos de mascotas, atender turnos, corregir errores y consultar un catálogo de servicios.
 
 ## Importante antes de empezar
 
-Este proyecto está preparado para **estudiar y transcribir manualmente**. Este es un repositorio de estudio NUEVO e INDEPENDIENTE. No reemplaza, clona ni modifica `Patitas-Motor` original. Incluye las rutas de compatibilidad de ejercicios anteriores y los nombres solicitados por el profesor:
-
-- `src/Nodo.js`, `src/lista.js`, `pruebas/nodos.js`, `pruebas/lista.js`, `bitacora.md`.
-- También incluye rutas de compatibilidad (`pruebas/nodos.js`, `pruebas/lista.js`, `src/ListaEnlazada.js`, `bitacora.md`) para que funcionen los comandos del enunciado.
+Este repositorio reúne únicamente la Semana 2. Conserva las rutas del enunciado para ejecutar las pruebas, como `pruebas/nodos.js` y `pruebas/lista.js`.
 - **Al completar el MiniReto 12**, la lógica principal está en `src/estructuras/` y `src/dominio/`. Los archivos originales de `src/` son accesos compatibles que importan esa lógica; no debes mantener dos copias distintas de las clases.
 - **Catálogo real del profesor:** transcrito del enunciado adjunto (Consultas, Cirugías, Vacunas, con Especializada y los servicios originales).
 
@@ -59,9 +56,6 @@ Patitas Motor Semana 2/
 │   ├── Cola.js, Pila.js, RegistroClinico.js, Recepcion.js, Editor.js, catalogo.js
 │   ├── reporte.js
 │   └── simulacion.js
-│   ├── nodo.js
-│   ├── ListaEnlazada.js
-│   └── correcciones.js
 ├── pruebas/                 # pruebas nuevas y nombres del enunciado
 │   ├── nodos.js, lista.js, correcciones.js
 │   ├── cola.js, medir-cola.js, recepcion.js, editor.js
@@ -112,15 +106,9 @@ La raíz debe ser la carpeta del proyecto, **no** tu carpeta personal `/home/coh
 
 Utilizar cuatro espacios de sangría; un espacio alrededor de `=`, `+`, `===` y otros operadores; punto y coma al final de instrucciones; separación visual entre métodos; comentarios breves que expliquen el porqué. Mantener una sola responsabilidad por archivo.
 
+## Guías y procedencia
 
-## Historia de commits
+- [Guía paso a paso](GUIA_PASO_A_PASO.md): qué hace cada reto y cómo probarlo.
+- [Mapa de enunciados y rutas](MAPA_DE_ENUNCIADOS_Y_RUTAS.md): archivo y prueba de cada requisito.
 
-Este repositorio independiente contiene **12 commits** de estudio, uno por cada MiniReto. `git log --oneline --reverse` permite seguirlos. Los commits están identificados como material preparado con IA, no como trabajo escrito manualmente por el estudiante.
-
-## Repositorio de GitHub
-
-
-
-## Empieza por la guía
-
-Abre [la guía de estudio de los 12 MiniRetos](GUIA_PASO_A_PASO.md). Luego usa [el mapa de enunciados y rutas](MAPA_DE_ENUNCIADOS_Y_RUTAS.md) para ubicar el archivo y la prueba de cada punto. Esta copia se preparó a partir de [la implementación de referencia con IA](https://github.com/Ramael-L/Motor_Patitas_I.A), con rutas normalizadas y distintos commits por MiniReto. No se presenta como trabajo independiente sin asistencia. No incluye revisiones de pares ni sustentaciones simuladas como si hubieran ocurrido.
+Esta versión se preparó con apoyo de IA a partir de la [implementación de referencia](https://github.com/Ramael-L/Motor_Patitas_I.A). Los 12 commits de estudio se organizaron por MiniReto; no corresponden al historial original. No hay constancia de revisión de pares ni de sustentación.

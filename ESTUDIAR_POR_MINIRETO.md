@@ -1,8 +1,8 @@
-# Ruta de estudio: qué hice, dónde y cómo comprobarlo
+# Ruta de estudio: qué hace cada MiniReto y cómo comprobarlo
 
-Proyecto independiente **Patitas Motor Semana 2**. Empieza por los ejercicios 1–4, después 5–8 y finalmente 9–12. Abre el código al lado del enunciado. Cada reto corresponde a un commit local de Git.
+Proyecto independiente **Patitas Motor Semana 2**. Empieza por los ejercicios 1–4, después 5–8 y finalmente 9–12. Abre el código al lado del enunciado. Consulta el historial para seguir los commits de estudio por MiniReto.
 
-| MiniReto | Lo que implementé | Archivo principal | Cómo comprobarlo |
+| MiniReto | Qué resuelve | Archivo principal | Cómo comprobarlo |
 |---|---|---|---|
 | 1 | Nodo y enlaces manuales; costo de Lola | `src/Nodo.js`, `pruebas/nodos.js` | `node pruebas/nodos.js` |
 | 2 | Lista `cabeza/cola`, inserción O(1), callback | `src/estructuras/ListaEnlazada.js` | `node pruebas/lista.js` |

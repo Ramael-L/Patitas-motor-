@@ -1,8 +1,8 @@
 # Guía para estudiar los 12 MiniRetos — Patitas Motor Semana 2
 
-## Antes de copiar código
+## Antes de empezar
 
-Esta versión utiliza clases sencillas, ciclos `while`, `for...of`, `if` y funciones. No se necesitan bibliotecas externas. **Este es un proyecto INDEPENDIENTE. No pegues este ZIP en `Patitas-Motor`**: abre cada archivo, escríbelo o compáralo y ejecútalo. En particular, los comandos de este repositorio usan rutas en minúscula para las pruebas: `src/lista.js`, `pruebas/nodos.js`, `pruebas/lista.js` y `bitacora.md`.
+El proyecto usa clases, `while`, `for...of` e `if`, sin bibliotecas externas. Abre el repositorio de la Semana 2 por separado y ejecuta los comandos desde la raíz. Respeta las mayúsculas y minúsculas de cada ruta; por ejemplo, `src/lista.js` y `pruebas/nodos.js`.
 
 **Importante:** la portada y parte del cierre de Moodle dicen PSeInt, pero los enunciados detallados piden archivos JavaScript y comandos Node.js. Esta solución sigue los enunciados numerados.
 

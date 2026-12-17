@@ -1,6 +1,6 @@
 # Mapa de los 12 MiniRetos: enunciado → archivo → prueba
 
-Este documento es un índice de estudio basado en lo compartido por el estudiante: los enunciados originales de los MiniRetos 1–4 (archivo enviado) y de los MiniRetos 5–12 (mensaje de conversación). Su propósito es **no olvidar los requisitos del profesor** al estudiar desde cero. No hace falta terminar los doce retos de golpe: trabajar uno, probarlo, explicarlo, hacer commit y recién entonces avanzar.
+Usa este mapa para relacionar cada enunciado con su archivo y su prueba. Trabaja un MiniReto a la vez: lee el requisito, ejecuta la prueba y explica el resultado antes de pasar al siguiente.
 
 **Reglas del trabajo:** (1) no borrar ni rehacer lo que ya funciona, (2) mostrar la ruta exacta de cada archivo antes de tocarlo, (3) JavaScript sencillo y bien indentado, (4) respetar los nombres originales del GitHub, (5) explicar cada instrucción nueva y cada caso borde, (6) probar los CHECK, (7) confirmar la raíz y el remoto Git antes de hacer `add`, `commit` y `push`.
 
@@ -124,7 +124,7 @@ Este documento es un índice de estudio basado en lo compartido por el estudiant
 
 **Archivos:** `demo.js`, `pruebas/todo.js`, `README.md`, `bitacora.md`, `src/estructuras/`, `src/dominio/`.
 
-**CHECK:** `node demo.js` muestra cinco secciones; `node pruebas/todo.js` imprime todo OK; README y bitácora completos; commits separados por MiniReto. La prueba de clonar desde GitHub debe hacerla el estudiante una vez que suba los cambios.
+**CHECK:** `node demo.js` muestra cinco secciones; `node pruebas/todo.js` imprime todo OK; README y bitácora completos; commits separados por MiniReto. Para comprobar la copia publicada, clona el repositorio en otra carpeta y vuelve a ejecutar ambas pruebas.
 
 **Preguntas:** ¿qué es `require`? ¿qué módulo depende de qué estructura? ¿cómo ejecutar desde cero?
 
