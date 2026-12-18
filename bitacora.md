@@ -424,7 +424,7 @@ Generé 100.000 atenciones y llamé `tamanioRecursivo()`. En la prueba del entor
 
 ## MiniReto 12 — Patitas v1.0: cierre de la semana
 
-El archivo `demo.js` muestra cinco secciones: 1. catálogo; 2. mañana con urgencias; 3. corrección con deshacer/rehacer; 4. historiales finales; 5. búsqueda, ruta y paquete. `pruebas/todo.js` verifica casos normales y casos borde de las estructuras e imprime **OK** o **FALLA**.
+Puedo verificar el resultado por partes: el reporte muestra los historiales, la simulación muestra el orden de atención y las pruebas de editor, catálogo y recursión validan sus operaciones. `pruebas/todo.js` reúne nueve grupos de pruebas y muestra **OK** o **FALLA**.
 
 Reorganicé las clases principales dentro de `src/estructuras/` y `src/dominio/`. Para conservar rutas compatibles con las instrucciones, los archivos originales de `src/` quedan como accesos compatibles mediante `require`; no duplican la lógica.
 
@@ -443,17 +443,17 @@ Reorganicé las clases principales dentro de `src/estructuras/` y `src/dominio/`
 | 9 | Conteo, listado y profundidad recursivos |
 | 10 | Buscar servicios, obtener rutas y aplicar un descuento una vez |
 | 11 | Recursión sobre nodos y límite de pila de llamadas |
-| 12 | Demostración v1.0, módulos organizados y pruebas finales |
+| 12 | Cierre v1.0: módulos organizados y pruebas finales |
 
 **Decisión final:** lista enlazada para historiales que se agregan y recorren; cola para el orden de pacientes; dos colas para la prioridad; pila para deshacer y rehacer; `Map` para encontrar el historial por nombre; funciones recursivas para un catálogo anidado de profundidad desconocida. El código mantiene funciones iterativas en operaciones habituales sobre historiales grandes para no consumir demasiada memoria.
 
 **Comandos de verificación final:**
 
 ```bash
-node demo.js
+node src/simulacion.js
 node pruebas/todo.js
 ```
 
-Antes de cualquier `git add`, compruebo `git rev-parse --show-toplevel` y `git remote -v` para asegurarme de estar dentro del repositorio correcto. Debo hacer un commit por MiniReto al trabajar las etapas una a una, y el lanzamiento final se identifica como fue bastante mas complicado de lo que pense terminar este proyecto**Patitas v1.0**.
+Antes de cualquier `git add`, compruebo `git rev-parse --show-toplevel` y `git remote -v` para asegurarme de estar dentro del repositorio correcto. Debo hacer un commit por MiniReto al trabajar las etapas una a una, y el lanzamiento final se identifica como **Patitas v1.0**. Fue más complicado de lo que pensé terminar este proyecto.
 
-La procedencia y el alcance de estos registros están en el [README](README.md#guías-y-procedencia).
+La procedencia y el alcance de estos registros están en el [README](README.md#procedencia).

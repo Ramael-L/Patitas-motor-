@@ -2,69 +2,47 @@
 
 Proyecto de práctica de JavaScript para administrar historiales clínicos de mascotas, atender turnos, corregir errores y consultar un catálogo de servicios.
 
-## Importante antes de empezar
+Para ejecutar el proyecto solo necesitas Node.js. Abre una terminal en la raíz del repositorio. No requiere `npm install`.
 
-Este repositorio reúne únicamente la Semana 2. Conserva las rutas del enunciado para ejecutar las pruebas, como `pruebas/nodos.js` y `pruebas/lista.js`.
-- **Al completar el MiniReto 12**, la lógica principal está en `src/estructuras/` y `src/dominio/`. Los archivos originales de `src/` son accesos compatibles que importan esa lógica; no debes mantener dos copias distintas de las clases.
-- **Catálogo real del profesor:** transcrito del enunciado adjunto (Consultas, Cirugías, Vacunas, con Especializada y los servicios originales).
-
-## Requisitos
-
-- Node.js, VS Code, Git y GitHub.
-- JavaScript CommonJS: `require` y `module.exports`.
-- No necesita paquetes externos ni `npm install`.
-
-## Comandos para ejecutar desde la carpeta principal
+## Día 1 · v0.1: historial clínico
 
 ```bash
 node pruebas/nodos.js
 node pruebas/lista.js
 node pruebas/correcciones.js
 node src/reporte.js
+```
+
+El reporte muestra los historiales y los totales de la muestra: Lola $275.000, Toby $265.000 y Mía $280.000.
+
+## Día 2 · v0.2: recepción y edición
+
+```bash
 node pruebas/cola.js
 node pruebas/medir-cola.js
 node pruebas/recepcion.js
 node pruebas/editor.js
 node src/simulacion.js
+```
+
+La simulación del sábado atiende siete mascotas. Las urgencias tienen prioridad y cada cola respeta el orden de llegada. El editor usa pilas para deshacer y rehacer correcciones.
+
+## Día 3 · v1.0: catálogo y recursión
+
+```bash
 node pruebas/catalogo.js
 node pruebas/recursion.js
-node demo.js
 node pruebas/todo.js
 ```
 
-La prueba de 100.000 nodos en `pruebas/recursion.js` provoca un `RangeError` **controlado y explicado**. No significa que falle el proyecto.
+El catálogo tiene nueve servicios, profundidad 3 y un paquete de Cirugías de $702.000. La prueba de 100.000 nodos captura el `RangeError` cuando se alcanza el límite de la pila de llamadas; la prueba no se detiene por ese error controlado.
 
 ## Estructura
 
-```text
-Patitas Motor Semana 2/
-├── src/
-│   ├── estructuras/
-│   │   ├── Nodo.js
-│   │   ├── ListaEnlazada.js
-│   │   ├── Cola.js
-│   │   └── Pila.js
-│   ├── dominio/
-│   │   ├── RegistroClinico.js
-│   │   ├── Recepcion.js
-│   │   ├── Editor.js
-│   │   ├── catalogo.js
-│   │   └── datosClinicos.js
-│   ├── Nodo.js              # nombre anterior conservado
-│   ├── lista.js             # nombre anterior conservado
-│   ├── ListaEnlazada.js     # nombre pedido por el profesor
-│   ├── Cola.js, Pila.js, RegistroClinico.js, Recepcion.js, Editor.js, catalogo.js
-│   ├── reporte.js
-│   └── simulacion.js
-├── pruebas/                 # pruebas nuevas y nombres del enunciado
-│   ├── nodos.js, lista.js, correcciones.js
-│   ├── cola.js, medir-cola.js, recepcion.js, editor.js
-│   ├── catalogo.js, recursion.js, todo.js
-├── bitacora.md
-├── GUIA_PASO_A_PASO.md
-├── demo.js
-└── README.md
-```
+- [`src/estructuras/`](src/estructuras): nodo, lista enlazada, cola y pila.
+- [`src/dominio/`](src/dominio): historial, recepción, editor y catálogo. Los archivos de acceso en `src/` conservan rutas compatibles sin duplicar las clases.
+- [`pruebas/`](pruebas): verificaciones por tema y [batería final](pruebas/todo.js).
+- [`bitacora.md`](bitacora.md): los doce MiniRetos, sus decisiones y casos borde.
 
 ## ¿Qué hace cada estructura?
 
@@ -78,37 +56,6 @@ Patitas Motor Semana 2/
 | Map | Índice de mascotas | Buscar por nombre | O(1) promedio |
 | Catálogo anidado | Servicios y subcategorías | Recorrido recursivo | O(n) nodos y servicios |
 
-## Resultados esperados
-
-**MiniReto 4 (historiales de la tabla):** Lola $275.000, Toby $265.000 y Mía $280.000.
-
-**MiniRetos 6 y 8 (sábado):** Toby 8:00, Luna 8:20, Kira 8:40, Rocky 9:00, Max 9:20, Simón 9:40, Nala 10:00. Espera promedio: urgencias 8,33 min y generales 58,75 min. Son **siete** atenciones nuevas, una por mascota.
-
-**MiniRetos 9 y 10 (catálogo del profesor):** 9 servicios, profundidad 3, ruta `Patitas > Cirugías > Esterilización > Gata`; paquete Cirugías $702.000; cinco servicios en el rango $80.000–$150.000.
-
-**MiniReto 12:** `node demo.js` muestra cinco secciones y `node pruebas/todo.js` muestra `OK` en todas las pruebas.
-
-## Cómo estudiar y cómo hacer los commits
-
-Lee primero `MAPA_DE_ENUNCIADOS_Y_RUTAS.md`, después `GUIA_PASO_A_PASO.md` y finalmente `bitacora.md`. Trabaja un MiniReto a la vez y ejecuta su prueba antes de guardar cada avance con Git. Una copia final del ZIP **no produce automáticamente doce commits históricos**: debes registrar cada MiniReto cuando lo implementes.
-
-Antes de cualquier `git add`:
-
-```bash
-git rev-parse --show-toplevel
-git remote -v
-git status
-```
-
-La raíz debe ser la carpeta del proyecto, **no** tu carpeta personal `/home/cohorte8`. Comprueba también que `origin` sea tu repositorio Patitas Motor.
-
-## Estilo de código
-
-Utilizar cuatro espacios de sangría; un espacio alrededor de `=`, `+`, `===` y otros operadores; punto y coma al final de instrucciones; separación visual entre métodos; comentarios breves que expliquen el porqué. Mantener una sola responsabilidad por archivo.
-
-## Guías y procedencia
-
-- [Guía paso a paso](GUIA_PASO_A_PASO.md): qué hace cada reto y cómo probarlo.
-- [Mapa de enunciados y rutas](MAPA_DE_ENUNCIADOS_Y_RUTAS.md): archivo y prueba de cada requisito.
+## Procedencia
 
 Esta versión se preparó con apoyo de IA a partir de la [implementación de referencia](https://github.com/Ramael-L/Motor_Patitas_I.A). Los 12 commits de estudio se organizaron por MiniReto; no corresponden al historial original. No hay constancia de revisión de pares ni de sustentación.
