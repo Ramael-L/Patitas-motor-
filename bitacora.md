@@ -454,6 +454,6 @@ node demo.js
 node pruebas/todo.js
 ```
 
-Antes de cualquier `git add`, compruebo `git rev-parse --show-toplevel` y `git remote -v` para asegurarme de estar dentro del repositorio correcto. Debo hacer un commit por MiniReto al trabajar las etapas una a una, y el lanzamiento final se identifica como **Patitas v1.0**.
+Antes de cualquier `git add`, compruebo `git rev-parse --show-toplevel` y `git remote -v` para asegurarme de estar dentro del repositorio correcto. Debo hacer un commit por MiniReto al trabajar las etapas una a una, y el lanzamiento final se identifica como fue bastante mas complicado de lo que pense terminar este proyecto**Patitas v1.0**.
 
 La procedencia y el alcance de estos registros están en el [README](README.md#guías-y-procedencia).
